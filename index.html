@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Titã · Estúdio de treino na Vila Aurora</title>
+<meta name="description" content="Estúdio de treino na Vila Aurora, São Paulo. Turmas de até 8 alunos, hora marcada e plano individual no aplicativo.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@600;700&display=swap" rel="stylesheet">
+<link rel="icon" type="image/svg+xml" href="img/marca/simbolo.svg">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="logo" viewBox="0 0 240 240"><rect width="240" height="240" rx="60" fill="#2E9BD6"/><path d="M40 48H200L188 90H52L40 48Z" fill="#fff"/><path d="M108 90H152L130 138H154L98 214L116 158H92L108 90Z" fill="#FFCC00"/></symbol><symbol id="wordmark" viewBox="0 0 226 110"><g fill="currentColor"><path d="M22 109.282V50.482H40.6V109.282H22ZM2 52.482V36.282H60.6V52.482H2Z"/><path d="M68.1977 109.282V36.282H86.7977V109.282H68.1977Z"/><path d="M114.387 109.282V50.482H132.987V109.282H114.387ZM94.3867 52.482V36.282H152.987V52.482H94.3867Z"/><path d="M147.046 109.282L170.446 36.282H200.246L224.446 109.282H205.246L186.446 49.282L191.746 51.282H178.546L183.946 49.282L165.646 109.282H147.046ZM166.146 92.382L171.746 77.182H199.446L205.046 92.382H166.146Z"/></g><path fill="#FFCC00" d="M207.731 6.31473L214.051 23.6803L191.947 21.8926L195.394 31.3647L157.355 20.1804L182.042 19.2402L178.595 9.7681L207.731 6.31473Z"/></symbol>
+  <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12.04 2a9.9 9.9 0 0 0-8.5 15l-1.4 5.1 5.2-1.4A9.9 9.9 0 1 0 12.04 2Zm0 18.1a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3.1.8.8-3-.2-.3a8.2 8.2 0 1 1 7 3.9Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-chev" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></symbol>
+  <symbol id="i-chev-l" viewBox="0 0 24 24"><path d="m15 6-6 6 6 6"/></symbol>
+  <!-- modalidades -->
+  <symbol id="m-musc" viewBox="0 0 32 32"><path d="M4 13v6M8 10v12M24 10v12M28 13v6M8 16h16"/></symbol>
+  <symbol id="m-func" viewBox="0 0 32 32"><path d="M12 11a4 4 0 0 1 8 0"/><path d="M11 11h10l2 4a8 8 0 1 1-14 0Z"/></symbol>
+  <symbol id="m-hiit" viewBox="0 0 32 32"><circle cx="16" cy="18" r="10"/><path d="M16 18l4-4M13 4h6M16 4v4"/></symbol>
+  <symbol id="m-gap" viewBox="0 0 32 32"><circle cx="16" cy="16" r="11"/><circle cx="16" cy="16" r="6"/><circle cx="16" cy="16" r="1.5"/></symbol>
+  <symbol id="m-dance" viewBox="0 0 32 32"><path d="M12 24V8l14-3v16"/><circle cx="8.5" cy="24" r="3.5"/><circle cx="22.5" cy="21" r="3.5"/></symbol>
+  <symbol id="m-mob" viewBox="0 0 32 32"><circle cx="16" cy="6" r="2.5"/><path d="M6 12l10 2 10-2M16 14v6l-6 8M16 20l6 8"/></symbol>
+  <symbol id="m-kids" viewBox="0 0 32 32"><circle cx="16" cy="16" r="11"/><path d="M11.5 19a5 5 0 0 0 9 0M12 13h.01M20 13h.01"/></symbol>
+  <!-- diferenciais -->
+  <symbol id="f-ten" viewBox="0 0 32 32"><circle cx="11" cy="11" r="4"/><path d="M4 26a7 7 0 0 1 14 0M21 9a4 4 0 0 1 0 8M22 20a7 7 0 0 1 6 6"/></symbol>
+  <symbol id="f-app" viewBox="0 0 32 32"><rect x="9" y="3" width="14" height="26" rx="3"/><path d="M13 9h6M13 14h6M13 19h4"/></symbol>
+  <symbol id="f-eye" viewBox="0 0 32 32"><path d="M3 16s5-9 13-9 13 9 13 9-5 9-13 9S3 16 3 16Z"/><circle cx="16" cy="16" r="4"/></symbol>
+  <symbol id="f-cal" viewBox="0 0 32 32"><rect x="4" y="6" width="24" height="22" rx="3"/><path d="M4 13h24M11 3v6M21 3v6M10 19h4M18 19h4M10 24h4"/></symbol>
+  <symbol id="b-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+  <symbol id="b-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+  <symbol id="b-trend" viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8M15 7h6v6"/></symbol>
+</svg>
+
+<header class="nav" id="nav">
+  <div class="nav-shell">
+    <a class="brand" href="#topo" aria-label="Titã, início">
+      <svg aria-hidden="true"><use href="#logo"/></svg>
+      <span class="brand-txt"><svg class="wm" aria-hidden="true"><use href="#wordmark"/></svg><small>Estúdio de treino</small></span>
+    </a>
+    <nav class="nav-center" aria-label="Seções">
+      <ul class="nav-links">
+        <li><a href="#modalidades">Modalidades</a></li>
+        <li><a href="#espaco">O espaço</a></li>
+        <li><a href="#metodo">Como funciona</a></li>
+        <li><a href="#alunos">Alunos</a></li>
+        <li><a href="#duvidas">Dúvidas</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn-sm nav-cta" data-wa href="#"><i class="bolt" aria-hidden="true"></i><span>Agendar aula</span></a>
+    <button class="menu-btn" type="button" id="menuBtn" aria-expanded="false" aria-controls="menuPanel" aria-label="Abrir menu"><i></i><i></i></button>
+  </div>
+  <div class="menu-panel" id="menuPanel" hidden>
+    <ul>
+      <li><a href="#modalidades">Modalidades</a></li>
+      <li><a href="#espaco">O espaço</a></li>
+      <li><a href="#metodo">Como funciona</a></li>
+      <li><a href="#alunos">Alunos</a></li>
+      <li><a href="#duvidas">Dúvidas</a></li>
+    </ul>
+    <a class="btn" data-wa href="#"><i class="bolt" aria-hidden="true"></i><span>Agendar aula</span></a>
+  </div>
+</header>
+
+<main>
+  <!-- Hero -->
+  <section class="hero" id="topo">
+    <img class="hero-bg" src="img/home.webp" alt="" width="1536" height="1024" fetchpriority="high">
+    <div class="wrap hero-in">
+      <div class="hero-copy">
+      <span class="seal hero-seal" aria-hidden="true"><img class="seal-ring" src="img/marca/selo-anel.webp" alt="" width="96" height="96"><img class="seal-mark" src="img/marca/simbolo-cor.svg" alt="" width="40" height="42"></span>
+      <h1><span>Oito por vez.</span> <span>Treino seu.</span></h1>
+      <span class="spark" aria-hidden="true"></span>
+      <p class="hero-sub">Estúdio de treino com hora marcada, plano feito para você e no máximo oito alunos por turma</p>
+      <div class="hero-actions">
+        <a class="btn" data-wa href="#"><span>Agendar aula</span><svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        <a class="btn-line" href="#espaco"><span>Conhecer o estúdio</span><svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      </div>
+      </div>
+      <div class="floats" aria-hidden="true">
+        <div class="fl fl-app">
+          <div class="fl-app-head"><b>Treino de hoje</b><small>Semana 3</small></div>
+          <ul>
+            <li class="ok"><i></i>Levantamento terra<em>4 × 6</em></li>
+            <li class="ok"><i></i>Supino inclinado<em>3 × 10</em></li>
+            <li class="cur"><i></i>Remada curvada<em>3 × 12</em></li>
+          </ul>
+          <div class="fl-bar"><span></span></div>
+        </div>
+        <div class="fl fl-live"><span class="dot"></span>Professor no salão o tempo todo</div>
+        <div class="fl fl-seal"><span class="seal"><img class="seal-ring" src="img/marca/selo-anel.webp" alt="" width="132" height="132"><img class="seal-mark" src="img/marca/simbolo-cor.svg" alt="" width="56" height="58"></span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Modalidades -->
+  <section class="mods" id="modalidades" aria-label="Modalidades">
+    <div class="wrap">
+      <ul class="mods-row">
+        <li data-mod="musculacao" data-label="Musculação" data-desc="Carga certa, postura corrigida" data-ai="1" tabindex="0"><span class="ring"><img class="ring-photo" src="img/mod/musculacao.webp" alt="" loading="lazy"><svg aria-hidden="true"><use href="#m-musc"/></svg></span>Musculação</li>
+        <li data-mod="funcional" data-label="Funcional" data-desc="Força para empurrar, puxar e carregar" data-ai="1" tabindex="0"><span class="ring"><img class="ring-photo" src="img/mod/funcional.webp" alt="" loading="lazy"><svg aria-hidden="true"><use href="#m-func"/></svg></span>Funcional</li>
+        <li data-mod="hiit" data-label="HIIT" data-desc="Vinte minutos que valem uma hora" data-ai="1" tabindex="0"><span class="ring"><img class="ring-photo" src="img/mod/hiit.webp" alt="" loading="lazy"><svg aria-hidden="true"><use href="#m-hiit"/></svg></span>HIIT</li>
+        <li data-mod="gap" data-label="Glúteo e core" data-desc="Quadril forte, lombar protegida" data-ai="1" tabindex="0"><span class="ring"><img class="ring-photo" src="img/mod/gap.webp" alt="" loading="lazy"><svg aria-hidden="true"><use href="#m-gap"/></svg></span>Glúteo e core</li>
+        <li data-mod="fitdance" data-label="Ritmos" data-desc="Cardio com coreografia simples" data-ai="1" tabindex="0"><span class="ring"><img class="ring-photo" src="img/mod/fitdance.webp" alt="" loading="lazy"><svg aria-hidden="true"><use href="#m-dance"/></svg></span>Ritmos</li>
+        <li data-mod="mobilidade" data-label="Mobilidade" data-desc="Menos rigidez no dia a dia" data-ai="1" tabindex="0"><span class="ring"><img class="ring-photo" src="img/mod/mobilidade.webp" alt="" loading="lazy"><svg aria-hidden="true"><use href="#m-mob"/></svg></span>Mobilidade</li>
+        <li data-mod="infantil" data-label="Kids" data-desc="Coordenação e brincadeira, dos 6 aos 12" data-ai="1" tabindex="0"><span class="ring"><img class="ring-photo" src="img/mod/infantil.webp" alt="" loading="lazy"><svg aria-hidden="true"><use href="#m-kids"/></svg></span>Kids</li>
+      </ul>
+    </div>
+    <figure class="mod-peek" id="peek" aria-hidden="true">
+      <div class="peek-img"></div>
+      <figcaption><b></b><span></span><small></small></figcaption>
+    </figure>
+  </section>
+
+  <!-- O espaço: três cards -->
+  <section class="spaces" id="espaco">
+    <div class="wrap">
+      <div class="cards">
+        <article class="card">
+          <img src="img/parede.webp" alt="Halteres alinhados no suporte, em frente à parede azul da sala de força" loading="lazy">
+          <div class="card-in">
+            <h2>Sala de<br>força</h2>
+            <p>Racks, barras e halteres até 40 kg, sem fila para usar</p>
+            <a class="card-link" data-wa href="#">Agendar aula<svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          </div>
+        </article>
+        <article class="card card-low">
+          <img src="img/cardio.webp" alt="Bicicletas e esteiras de frente para uma janela com vista da cidade" loading="lazy">
+          <div class="card-in">
+            <h2>Cardio<br>com vista</h2>
+            <p>Bikes e esteiras viradas para a janela, com ar-condicionado</p>
+            <a class="card-link" data-wa href="#">Agendar aula<svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          </div>
+        </article>
+        <article class="card">
+          <img src="img/externa.webp" alt="Pátio externo com grama sintética, trenó e kettlebells" loading="lazy">
+          <div class="card-in">
+            <h2>Pátio<br>externo</h2>
+            <p>Grama sintética para trenó, kettlebell e alongamento</p>
+            <a class="card-link" data-wa href="#">Agendar aula<svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Diferenciais -->
+  <section class="feats" aria-label="Diferenciais">
+    <div class="wrap">
+      <ul class="feats-row">
+        <li><svg aria-hidden="true"><use href="#f-ten"/></svg><div><h3>8 por turma</h3><p>Em qualquer horário do dia</p></div></li>
+        <li><svg aria-hidden="true"><use href="#f-app"/></svg><div><h3>Plano no app</h3><p>Cada série e cada carga anotadas</p></div></li>
+        <li><svg aria-hidden="true"><use href="#f-eye"/></svg><div><h3>Olho na execução</h3><p>Correção durante a série</p></div></li>
+        <li><svg aria-hidden="true"><use href="#f-cal"/></svg><div><h3>Vaga reservada</h3><p>Seu horário fica guardado</p></div></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Método: três palavras -->
+  <section class="method" id="metodo">
+    <div class="wrap method-top">
+      <p class="eyebrow">Como funciona</p>
+      <p class="method-intro">Três passos, e um professor por perto em todos eles</p>
+    </div>
+    <ol class="rows">
+      <li class="row">
+        <div class="wrap row-in">
+          <h2 class="word">Agende</h2>
+          <div class="row-side">
+            <p>Pelo WhatsApp, a equipe mostra as vagas da semana, explica os planos e reserva o seu lugar na turma</p>
+            <img src="img/fachada.webp" alt="Fachada do estúdio, com porta de vidro de moldura azul" loading="lazy">
+          </div>
+        </div>
+      </li>
+      <li class="row row-blue">
+        <span class="row-bolt" aria-hidden="true"></span>
+        <div class="wrap row-in">
+          <h2 class="word">Treine</h2>
+          <div class="row-side">
+            <p>Em uma turma de até oito pessoas, com o professor acompanhando cada série e ajustando a carga quando precisa</p>
+            <img src="img/parede.webp" alt="Halteres na sala de força" loading="lazy">
+          </div>
+        </div>
+      </li>
+      <li class="row">
+        <div class="wrap row-in">
+          <h2 class="word">Avance</h2>
+          <div class="row-side">
+            <p>A cada quatro semanas o plano é revisto no app, a partir do que você já fez e de onde quer chegar</p>
+            <img src="img/cardio.webp" alt="Sala de cardio com vista da cidade" loading="lazy">
+          </div>
+        </div>
+      </li>
+    </ol>
+  </section>
+
+  <!-- Alunos -->
+  <section class="people" id="alunos">
+    <img class="people-mark" src="img/marca/simbolo-mono-navy.svg" alt="" width="460" height="477" loading="lazy">
+    <div class="wrap">
+      <div class="people-head">
+        <p class="eyebrow">O que dizem os alunos</p>
+        <h2>Palavra de<br>quem treina</h2>
+      </div>
+    </div>
+    <div class="marquee" aria-label="Avaliações de alunos">
+      <div class="marquee-track" id="track"></div>
+    </div>
+    <div class="wrap sticker-wrap">
+      <figure class="sticker" id="sticker"></figure>
+    </div>
+  </section>
+
+  <!-- Dúvidas -->
+  <section class="faq" id="duvidas">
+    <div class="wrap faq-grid">
+      <div class="faq-side">
+        <h2>Antes da<br>primeira aula</h2>
+        <p>Não achou sua resposta? Mande a pergunta no WhatsApp e a equipe responde</p>
+        <a class="btn-line" data-wa href="#"><span>Chamar no WhatsApp</span><svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      </div>
+      <div class="acc" id="acc"></div>
+    </div>
+  </section>
+
+  <!-- Visita -->
+  <section class="visit" id="visita">
+    <img class="visit-bg" src="img/salao-azul.webp" alt="">
+    <div class="wrap visit-in">
+      <div class="visit-title">
+        <h2>Primeira<br>aula<br>grátis</h2>
+        <span class="seal visit-seal"><img class="seal-ring" src="img/marca/selo-anel-amarelo.webp" alt="" width="168" height="168" loading="lazy"><img class="seal-mark" src="img/marca/simbolo-mono-navy.svg" alt="" width="70" height="72" loading="lazy"></span>
+      </div>
+      <div class="visit-side">
+        <p>Escolha um horário, treine com a turma e conheça o professor. Depois, você decide se quer continuar</p>
+        <a class="btn" data-wa href="#"><span>Agendar aula</span><svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        <dl class="visit-info">
+          <div><dt>Endereço</dt><dd><a href="https://www.google.com/maps/search/?api=1&query=Rua+das+Ac%C3%A1cias+210+S%C3%A3o+Paulo" target="_blank" rel="noopener">Rua das Acácias, 210<br>Vila Aurora, São Paulo</a></dd></div>
+          <div><dt>WhatsApp</dt><dd><a data-wa href="#">(11) 90000-0000</a></dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="brand brand-lg" href="#topo" aria-label="Titã, voltar ao início"><svg aria-hidden="true"><use href="#logo"/></svg><svg class="wm" aria-hidden="true"><use href="#wordmark"/></svg></a>
+        <p>Estúdio de treino em turmas pequenas, na Vila Aurora desde 2019</p>
+      </div>
+      <div><h3>Estúdio</h3><ul><li><a href="#modalidades">Modalidades</a></li><li><a href="#espaco">O espaço</a></li><li><a href="#metodo">Como funciona</a></li><li><a href="#alunos">Alunos</a></li></ul></div>
+      <div><h3>Endereço</h3><ul><li><a href="https://www.google.com/maps/search/?api=1&query=Rua+das+Ac%C3%A1cias+210+S%C3%A3o+Paulo" target="_blank" rel="noopener">Rua das Acácias, 210</a></li><li>Vila Aurora, São Paulo</li><li>Seg. a sex., 6h às 22h</li></ul></div>
+      <div><h3>Contato</h3><ul><li><a data-wa href="#">WhatsApp (11) 90000-0000</a></li><li><a href="#duvidas">Dúvidas frequentes</a></li></ul></div>
+    </div>
+    <div class="foot-base"><span>© 2026 Titã Estúdio de Treino</span><span>Vila Aurora · São Paulo</span></div>
+  </div>
+</footer>
+
+<div class="mbar" id="mbar"><a class="btn" data-wa href="#"><svg class="ic-l" aria-hidden="true"><use href="#i-wa"/></svg><span>Agendar aula</span></a></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/CustomEase.min.js" defer></script>
+<script src="js/script.js" defer></script>
+<script src="js/animations.js" defer></script>
+</body>
+</html>
